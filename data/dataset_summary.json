@@ -1,0 +1,145 @@
+{
+  "dataset_version": "1.0.0",
+  "generated_at": "2026-08-30T22:25:00Z",
+  "description": "Synthetic benchmark dataset for AI-powered restaurant and dish recommendation systems, designed to demonstrate dish-level vs restaurant-level rating divergence and semantic sentiment matching.",
+  "statistics": {
+    "total_restaurants": 15,
+    "total_dishes": 90,
+    "total_reviews": 395,
+    "average_dishes_per_restaurant": 6.0,
+    "average_reviews_per_dish": 4.39,
+    "price_range_distribution": {
+      "$": 1,
+      "$$": 6,
+      "$$$": 5,
+      "$$$$": 3
+    },
+    "cuisine_diversity": [
+      "Italian",
+      "Japanese",
+      "Mexican",
+      "Indian",
+      "Thai",
+      "French",
+      "Vietnamese",
+      "Mediterranean / Greek",
+      "Korean",
+      "American BBQ",
+      "Ethiopian",
+      "Spanish Tapas",
+      "Chinese Sichuan",
+      "Middle Eastern / Levantine",
+      "Peruvian Nikkei"
+    ],
+    "spice_level_distribution": {
+      "None": 28,
+      "Mild": 26,
+      "Medium": 20,
+      "Hot": 12,
+      "Extra Hot": 4
+    },
+    "review_sentiment_distribution": {
+      "positive": 305,
+      "neutral": 27,
+      "negative": 63
+    },
+    "key_insights": [
+      "Every restaurant contains high-performing standout signature dishes alongside intentionally flawed/mediocre dishes to reflect realistic dining variance.",
+      "High restaurant rating (e.g. 4.8 or 4.9) does NOT guarantee high dish rating (e.g. Tiramisu at Trattoria Bella Vista has a 2.00 dish rating despite the restaurant's 4.8 star rating).",
+      "Low or moderately rated casual spots (e.g. Pho & Saigon Street with 4.3 overall) contain 4.80-rated standout signature dishes (Phở Đặc Biệt).",
+      "Ingredients and dietary tags allow nuanced filtering for vegan, pescatarian, halal, gluten-free, and nut-free diets."
+    ]
+  },
+  "discrepancy_examples": [
+    {
+      "restaurant": "Trattoria Bella Vista",
+      "restaurant_rating": 4.8,
+      "top_dish": {"name": "Truffle Tagliolini", "dish_rating": 4.60},
+      "worst_dish": {"name": "Tiramisu Tradizionale", "dish_rating": 2.00, "reason": "Waterlogged ladyfingers, overly sweet syrup"}
+    },
+    {
+      "restaurant": "Sakura Omakase & Izakaya",
+      "restaurant_rating": 4.9,
+      "top_dish": {"name": "Tokujyo Nigiri Tasting (7 pcs)", "dish_rating": 4.80},
+      "worst_dish": {"name": "A5 Wagyu Beef Gyoza (5 pcs)", "dish_rating": 2.00, "reason": "Soggy top, burnt bottom, greasy mouthfeel"}
+    },
+    {
+      "restaurant": "Taquería El Fuego Sagrado",
+      "restaurant_rating": 4.4,
+      "top_dish": {"name": "Quesabirria con Consomé (3 pcs)", "dish_rating": 4.80},
+      "worst_dish": {"name": "Enchiladas Suizas Verdes", "dish_rating": 2.00, "reason": "Dry rubbery chicken, watery bland sauce"}
+    },
+    {
+      "restaurant": "Royal Saffron Spice Lounge",
+      "restaurant_rating": 4.6,
+      "top_dish": {"name": "Old Delhi Butter Chicken", "dish_rating": 4.60},
+      "worst_dish": {"name": "Kashmiri Lamb Rogan Josh", "dish_rating": 2.00, "reason": "Overly sweet sauce, tough lamb, missing Kashmiri spices"}
+    },
+    {
+      "restaurant": "Bangkok Lotus House",
+      "restaurant_rating": 4.5,
+      "top_dish": {"name": "Pad Kra Pao Gai", "dish_rating": 4.80},
+      "worst_dish": {"name": "Kaeng Khiao Wan (Green Curry Beef)", "dish_rating": 1.80, "reason": "Watery sugary curry, generic paste flavor"}
+    },
+    {
+      "restaurant": "Le Bistro Provençal",
+      "restaurant_rating": 4.7,
+      "top_dish": {"name": "Confit de Canard", "dish_rating": 4.80},
+      "worst_dish": {"name": "Soupe à l'Oignon Gratinée", "dish_rating": 1.80, "reason": "Inedibly salty bouillon base, rubbery lukewarm cheese"}
+    },
+    {
+      "restaurant": "Phở & Saigon Street",
+      "restaurant_rating": 4.3,
+      "top_dish": {"name": "Phở Đặc Biệt", "dish_rating": 4.80},
+      "worst_dish": {"name": "Bánh Mì Thịt Nguội", "dish_rating": 1.80, "reason": "Rock-hard stale baguette, skimpy pate"}
+    },
+    {
+      "restaurant": "Aegean Breeze Taverna",
+      "restaurant_rating": 4.6,
+      "top_dish": {"name": "Charred Aegean Octopus", "dish_rating": 4.80},
+      "worst_dish": {"name": "Classic Baked Moussaka", "dish_rating": 2.00, "reason": "Oil-soaked heavy eggplant, bland under-seasoned ragu"}
+    },
+    {
+      "restaurant": "Seoul Garden BBQ & Pocha",
+      "restaurant_rating": 4.5,
+      "top_dish": {"name": "LA Galbi Prime Short Ribs", "dish_rating": 4.80},
+      "worst_dish": {"name": "Haemul Pajeon", "dish_rating": 2.00, "reason": "Gummy raw center, stingy seafood"}
+    },
+    {
+      "restaurant": "Smokey Mountain Pit BBQ",
+      "restaurant_rating": 4.2,
+      "top_dish": {"name": "Texas Style Smoked Prime Brisket", "dish_rating": 4.60},
+      "worst_dish": {"name": "Four-Cheese Baked Mac & Cheese", "dish_rating": 1.60, "reason": "Dry, chalky processed taste"}
+    },
+    {
+      "restaurant": "Abyssinia Heritage Kitchen",
+      "restaurant_rating": 4.7,
+      "top_dish": {"name": "Doro Wat (Royal Chicken Stew)", "dish_rating": 4.80},
+      "worst_dish": {"name": "Gomen (Braised Collard Greens)", "dish_rating": 1.80, "reason": "Bitter, stringy undercooked greens"}
+    },
+    {
+      "restaurant": "La Taberna del Sol",
+      "restaurant_rating": 4.4,
+      "top_dish": {"name": "Gambas al Ajillo", "dish_rating": 4.60},
+      "worst_dish": {"name": "Patatas Bravas Tradicionales", "dish_rating": 1.80, "reason": "Soggy cafeteria potatoes, ketchup-like sauce"}
+    },
+    {
+      "restaurant": "Chengdu Chili Garden",
+      "restaurant_rating": 4.6,
+      "top_dish": {"name": "Authentic Sichuan Mapo Tofu", "dish_rating": 4.80},
+      "worst_dish": {"name": "Dan Dan Mian", "dish_rating": 2.00, "reason": "Clumpy noodles drowned in excessive peanut oil"}
+    },
+    {
+      "restaurant": "Al-Madina Charcoal Grill",
+      "restaurant_rating": 4.3,
+      "top_dish": {"name": "Mixed Charcoal Grill Platter", "dish_rating": 4.80},
+      "worst_dish": {"name": "Creamy Hummus Bil Tahina", "dish_rating": 2.00, "reason": "Grainy bitter texture from unrefined raw tahini"}
+    },
+    {
+      "restaurant": "Lima Fuego Nikkei",
+      "restaurant_rating": 4.8,
+      "top_dish": {"name": "Hamachi Tiradito al Ají Amarillo", "dish_rating": 4.80},
+      "worst_dish": {"name": "Classic Lomo Saltado Criollo", "dish_rating": 2.00, "reason": "Oversalted soy glaze, soggy fries, chewy meat"}
+    }
+  ]
+}

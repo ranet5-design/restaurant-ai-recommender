@@ -1,0 +1,167 @@
+[
+  {
+    "id": "rest-001",
+    "name": "Trattoria Bella Vista",
+    "cuisine_type": "Italian",
+    "overall_star_rating": 4.8,
+    "price_range": "$$$",
+    "address": "412 Bella Vista Way, North Beach, CA 94133",
+    "phone": "(415) 555-0182",
+    "features": ["Handmade Pasta", "Wood-Fired Oven", "Outdoor Patio", "Extensive Wine List"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-002",
+    "name": "Sakura Omakase & Izakaya",
+    "cuisine_type": "Japanese",
+    "overall_star_rating": 4.9,
+    "price_range": "$$$$",
+    "address": "820 Japantown Blvd, Suite 100, San Francisco, CA 94115",
+    "phone": "(415) 555-0294",
+    "features": ["Omakase Counter", "Sake Sommelier", "Toyosu Market Imports", "Private Dining"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-003",
+    "name": "Taquería El Fuego Sagrado",
+    "cuisine_type": "Mexican",
+    "overall_star_rating": 4.4,
+    "price_range": "$$",
+    "address": "1540 Mission St, San Francisco, CA 94103",
+    "phone": "(415) 555-0371",
+    "features": ["Trompo Al Pastor", "Handmade Corn Tortillas", "Salsa Bar", "Late Night"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-004",
+    "name": "Royal Saffron Spice Lounge",
+    "cuisine_type": "Indian",
+    "overall_star_rating": 4.6,
+    "price_range": "$$$",
+    "address": "230 Spice Market Way, Jersey City, NJ 07302",
+    "phone": "(201) 555-0482",
+    "features": ["Clay Tandoor", "Vegetarian & Halal Friendly", "Craft Cocktails", "Dum Biryani"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-005",
+    "name": "Bangkok Lotus House",
+    "cuisine_type": "Thai",
+    "overall_star_rating": 4.5,
+    "price_range": "$$",
+    "address": "674 Elmwood Ave, Seattle, WA 98101",
+    "phone": "(206) 555-0591",
+    "features": ["Authentic Spice Levels", "Wok Hei Specialties", "Thai Iced Tea Bar", "Gluten-Free Options"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-006",
+    "name": "Le Bistro Provençal",
+    "cuisine_type": "French",
+    "overall_star_rating": 4.7,
+    "price_range": "$$$$",
+    "address": "128 Rue Vendôme, Boston, MA 02116",
+    "phone": "(617) 555-0628",
+    "features": ["Classic French Bistro", "Duck Confit Specialist", "Natural Wine Selection", "Romantic Ambiance"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-007",
+    "name": "Phở & Saigon Street",
+    "cuisine_type": "Vietnamese",
+    "overall_star_rating": 4.3,
+    "price_range": "$",
+    "address": "1044 Argyle St, Chicago, IL 60640",
+    "phone": "(773) 555-0744",
+    "features": ["18-Hour Bone Broth", "Drip Vietnamese Coffee", "Fast Casual", "Cash & Card Accepted"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-008",
+    "name": "Aegean Breeze Taverna",
+    "cuisine_type": "Mediterranean / Greek",
+    "overall_star_rating": 4.6,
+    "price_range": "$$$",
+    "address": "550 Ocean Vista Dr, Miami Beach, FL 33139",
+    "phone": "(305) 555-0819",
+    "features": ["Seafood Flown from Greece", "Open Wood Charcoal Grill", "Santorini Wine List", "Waterfront View"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-009",
+    "name": "Seoul Garden BBQ & Pocha",
+    "cuisine_type": "Korean",
+    "overall_star_rating": 4.5,
+    "price_range": "$$$",
+    "address": "32 W 32nd St, Koreatown, New York, NY 10001",
+    "phone": "(212) 555-0923",
+    "features": ["Table Charcoal Grills", "Late Night Pocha", "House Fermented Banchan", "Soju Towers"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-010",
+    "name": "Smokey Mountain Pit BBQ",
+    "cuisine_type": "American BBQ",
+    "overall_star_rating": 4.2,
+    "price_range": "$$",
+    "address": "782 Smokehouse Ln, Nashville, TN 37203",
+    "phone": "(615) 555-0108",
+    "features": ["100% Post Oak Smoked", "Offset Wood Pits", "Craft Beer on Tap", "Live Country Music"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-011",
+    "name": "Abyssinia Heritage Kitchen",
+    "cuisine_type": "Ethiopian",
+    "overall_star_rating": 4.7,
+    "price_range": "$$",
+    "address": "1942 9th St NW, Washington, DC 20001",
+    "phone": "(202) 555-0114",
+    "features": ["100% Teff Injera", "Communal Dining", "Traditional Coffee Ceremony", "Vegan Platter Specialist"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-012",
+    "name": "La Taberna del Sol",
+    "cuisine_type": "Spanish Tapas",
+    "overall_star_rating": 4.4,
+    "price_range": "$$$",
+    "address": "408 Calle Mayor, Austin, TX 78701",
+    "phone": "(512) 555-0128",
+    "features": ["Authentic Jamón Ibérico", "Socarrat Paella", "Porrón Wine Service", "Live Flamenco"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-013",
+    "name": "Chengdu Chili Garden",
+    "cuisine_type": "Chinese Sichuan",
+    "overall_star_rating": 4.6,
+    "price_range": "$$",
+    "address": "818 International Blvd, Houston, TX 77036",
+    "phone": "(713) 555-0139",
+    "features": ["Mala Numbing Peppercorns", "Pixian Doubanjiang Imports", "Live Seafood Tank", "Family Style Banquets"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-014",
+    "name": "Al-Madina Charcoal Grill",
+    "cuisine_type": "Middle Eastern / Levantine",
+    "overall_star_rating": 4.3,
+    "price_range": "$$",
+    "address": "1360 Atlantic Ave, Brooklyn, NY 11216",
+    "phone": "(718) 555-0144",
+    "features": ["Lump Charcoal Mangal", "Fresh Baked Saj Bread", "Halal Certified", "House Made Toum"],
+    "total_dishes": 6
+  },
+  {
+    "id": "rest-015",
+    "name": "Lima Fuego Nikkei",
+    "cuisine_type": "Peruvian Nikkei",
+    "overall_star_rating": 4.8,
+    "price_range": "$$$$",
+    "address": "902 Wilshire Blvd, Santa Monica, CA 90401",
+    "phone": "(310) 555-0158",
+    "features": ["Nikkei Fusion", "Ceviche Bar", "Pisco Sour Program", "Ocean Terrace"],
+    "total_dishes": 6
+  }
+]
